@@ -1,0 +1,5 @@
+.vscode
+.venv
+.pytest_cache
+/lib/__pycache__
+/testing/__pycache__
